@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research paper | Dan Khan</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0420;--panel:#170b35;--line:#3a2470;--text:#e8eefc;--dim:#b9b3cc;--accent:#b69cff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.65 Barlow,system-ui,sans-serif}
+header,main,footer{max-width:58rem;margin:auto;padding:0 1.25rem}
+a{color:var(--accent)}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.1;margin:0 0 .8rem}
+h1{font-size:clamp(2.6rem,8vw,4.8rem)}
+h2{font-size:2.1rem}
+h3{font-size:1.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}
+nav strong{margin-right:auto}
+nav a{color:var(--text);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:5rem 0 4rem}
+.hero p{max-width:36rem;color:var(--dim)}
+.button{display:inline-block;background:var(--accent);color:var(--bg);padding:.7rem 1.2rem;border-radius:4px;text-decoration:none;font-weight:500}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+iframe{width:100%;height:70vh;border:1px solid var(--line);background:var(--panel);margin-top:1rem}
+.topics{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.topics article{background:var(--panel);padding:1.5rem;border-radius:6px}
+.flow{color:var(--accent);font-weight:500}
+footer{padding-top:2rem;padding-bottom:2rem;color:var(--dim)}
+
+nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}
+.hero h2{color:var(--accent)}
+.button{margin:0 .75rem .75rem 0}
+.alt{background:none;color:var(--accent);border:1px solid var(--accent)}
+section:first-child{border:0}
+nav{align-items:center;gap:.6rem}
+nav a,nav a[aria-current]{border:1px solid var(--line);border-radius:4px;padding:.35rem .9rem}
+nav a:hover{border-color:var(--accent);text-decoration:none}
+nav a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+/* wide screens */
+header,main,footer{max-width:none;padding-left:5vw;padding-right:5vw}
+.hero p{max-width:44rem}
+@media (min-width:64rem){html{font-size:clamp(16px,1.2vw,24px)}.rocket{max-width:32rem}}
+/* phone menu */
+@media (max-width:40rem){nav{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}nav strong{grid-column:1/-1}nav a{text-align:center}}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:2rem 0;max-width:60rem}
+.thumb{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.5rem;cursor:zoom-in;color:var(--text);font:inherit;font-size:.85rem;margin:0}
+.thumb img{width:100%;height:clamp(5rem,14vw,11rem);object-fit:contain;background:#fff;border-radius:4px}
+.thumb:hover{border-color:var(--accent)}
+dialog{max-width:95vw;max-height:95vh;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.75rem}
+dialog::backdrop{background:#000c}
+dialog img{display:block;max-width:100%;max-height:80vh;margin:auto}
+dialog button{font:inherit;cursor:pointer;margin:0 0 .5rem auto;display:block;background:var(--accent);color:var(--bg);border:0;border-radius:4px;padding:.3rem .8rem}
+@media (max-width:40rem){.thumbs{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <strong>Dan Khan</strong>
+    <a href="index.html">Home</a>
+    <a href="about.html">About me</a>
+    <a href="work.html" aria-current="page">My work</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <p>RESEARCH PORTFOLIO<br>FEATURED RESEARCH · 2026</p>
+    <h1>Nuclear Propulsion in Space Exploration</h1>
+    <p>An engineering investigation into performance, feasibility and future applications.</p>
+    <p>Dan Khan · 22 December 2026</p>
+    <img src="mars.jpg" alt="Spacecraft travelling to Mars" onerror="this.remove()" style="width:100%;border-radius:6px">
+  </div>
+  <section>
+    <h2>Abstract</h2>
+    <p>RESEARCH SUMMARY</p>
+    <p>This research investigates the potential of nuclear propulsion technologies in future space exploration, focusing on Nuclear Thermal Propulsion (NTP) and Nuclear Electric Propulsion (NEP).</p>
+    <p>It examines their operating principles, performance advantages, engineering challenges and potential applications in interplanetary missions.</p>
+  </section>
+  <section>
+<h2>Research question</h2>
+<p>Can nuclear propulsion make crewed interplanetary travel more efficient and practical than relying on chemical propulsion alone?</p>
+<h3>Objectives</h3>
+<ul>
+<li>Explain how NTP and NEP generate thrust.</li>
+<li>Compare their performance using specific impulse, thrust and simplified calculations.</li>
+<li>Evaluate the engineering challenges.</li>
+<li>Consider a mixed propulsion design for a Mars mission.</li>
+</ul>
+</section>
+<section>
+<h2>Methodology</h2>
+<p>Secondary research using NASA, US Department of Energy, US Government Accountability Office and National Academies sources, with simplified calculations based on the ideal rocket equation. No experimental testing or detailed mission simulation.</p>
+</section>
+<section>
+<h2>Key findings</h2>
+<ul>
+<li>In an idealised 100-tonne comparison, a 900 s NTP target uses about 50 t of propellant, against 75 t for a 450 s chemical engine.</li>
+<li>An illustrative 1 MW electric thruster gives about 40 N of thrust: very efficient, but low thrust.</li>
+<li>Reactor, shielding, radiator and tank mass can offset the propellant saving.</li>
+<li>A hybrid design remains the most realistic near-term concept.</li>
+</ul>
+</section>
+<section>
+<h2>Diagrams</h2>
+<div class="thumbs">
+<button type="button" class="thumb"><img src="paper-ntp.png" alt="Nuclear thermal propulsion flow path"><span>Nuclear thermal propulsion flow path</span></button>
+<button type="button" class="thumb"><img src="paper-nep.png" alt="Nuclear electric propulsion flow path"><span>Nuclear electric propulsion flow path</span></button>
+<button type="button" class="thumb"><img src="paper-chart.png" alt="Ideal mass ratio against required delta-v"><span>Ideal mass ratio against required delta-v</span></button>
+</div>
+<dialog id="big" aria-label="Enlarged picture"><form method="dialog"><button>Close ✕</button></form><img alt=""></dialog>
+</section>
+<section>
+    <h2>Research overview</h2>
+    <div class="topics">
+      <article><h3>NTP</h3>Nuclear Thermal Propulsion</article>
+      <article><h3>NEP</h3>Nuclear Electric Propulsion</article>
+    </div>
+  </section>
+  <section>
+    <h2>Read the full research paper</h2>
+    <p>Explore the complete investigation, including technical analysis, comparisons, calculations and references.</p>
+    <iframe src="research-paper.pdf" title="Preview of the research paper"></iframe>
+    <p><a class="button" href="research-paper.pdf">VIEW FULL RESEARCH PAPER →</a></p>
+  </section>
+  <section>
+    <h2>References and acknowledgements</h2>
+    <p><a href="research-paper.pdf#page=20">Scientific literature, technical reports and institutional publications</a> used throughout this research.</p>
+  </section>
+</main>
+<footer>© 2026 Dan Khan</footer>
+<script>
+const big=document.getElementById('big');
+document.querySelectorAll('.thumb').forEach(b=>b.onclick=()=>{const i=b.querySelector('img'),t=big.querySelector('img');t.src=i.src;t.alt=i.alt;big.showModal()});
+big.onclick=e=>{if(e.target===big)big.close()};
+</script>
+</body>
+</html>
